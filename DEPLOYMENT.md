@@ -6,7 +6,7 @@ This guide provides step-by-step instructions to deploy the **Smart Estate AI** 
 
 ## ⚡ Method 1: One-Click Blueprint Deployment (Recommended)
 
-Render Blueprints allow you to deploy the entire stack using the included Infrastructure-as-Code file [`render.yaml`](file:///Users/harsh/Desktop/Smart%20Estate%20AI/render.yaml).
+Render Blueprints allow you to deploy the entire stack using the included Infrastructure-as-Code file [`render.yaml`](./render.yaml).
 
 ### Steps:
 1. Ensure your latest changes are pushed to GitHub:
@@ -17,8 +17,8 @@ Render Blueprints allow you to deploy the entire stack using the included Infras
    ```
 2. Navigate to your [Render Dashboard](https://dashboard.render.com/).
 3. Click the **New +** button in the top navigation bar and select **Blueprint**.
-4. Connect your GitHub repository: `harsh-052005/Smart-Estate-AI`.
-5. Render will automatically detect [`render.yaml`](file:///Users/harsh/Desktop/Smart%20Estate%20AI/render.yaml) and pre-populate all parameters:
+4. Connect your GitHub repository: `khyatityagi/Smart-Estate-AI`.
+5. Render will automatically detect [`render.yaml`](./render.yaml) and pre-populate all parameters:
    - **Service Name**: `smart-estate-ai`
    - **Runtime**: `Docker` (Multi-stage build with Node 20 + Python 3.11 + XGBoost runtime)
    - **Dockerfile**: `./Dockerfile`
@@ -34,7 +34,7 @@ Render Blueprints allow you to deploy the entire stack using the included Infras
 If you prefer configuring the Web Service manually via the Render UI:
 
 1. Go to [Render Dashboard](https://dashboard.render.com/) -> **New +** -> **Web Service**.
-2. Select your GitHub repository: `harsh-052005/Smart-Estate-AI`.
+2. Select your GitHub repository: `khyatityagi/Smart-Estate-AI`.
 3. Fill in the configuration details:
    - **Name**: `smart-estate-ai`
    - **Region**: Oregon (US West) or Frankfurt (EU)
@@ -62,7 +62,7 @@ If you prefer configuring the Web Service manually via the Render UI:
 
 ## 🐳 Method 3: Docker Deployment on Render
 
-A production-ready multi-stage [`Dockerfile`](file:///Users/harsh/Desktop/Smart%20Estate%20AI/Dockerfile) is also provided. This packages the Node.js frontend compiler and Python ML inference engine into an isolated image:
+A production-ready multi-stage [`Dockerfile`](./Dockerfile) is also provided. This packages the Node.js frontend compiler and Python ML inference engine into an isolated image:
 
 1. In Render Dashboard, click **New +** -> **Web Service**.
 2. Select `Smart-Estate-AI` repository.

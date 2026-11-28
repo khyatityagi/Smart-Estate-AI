@@ -2,7 +2,7 @@
   Smart Estate AI -- Phase 3: Data Preparation Verification Report
 ========================================================================
   Stage     : Phase 3 Verification & Diagnostics
-  Dataset   : /Users/harsh/Desktop/Smart Estate AI/india_housing_prices.csv
+  Dataset   : ./india_housing_prices.csv
   Script    : scripts/prepare_data.py
   Mode      : Verification & Quality Assurance (Read-Only)
   Status    : ALL 6 VERIFICATION CHECKS PASSED
@@ -116,7 +116,7 @@
         - Target used strictly as regression output y : TRUE
 
     (b) Original CSV Immutability:
-        - File Path         : /Users/harsh/Desktop/Smart Estate AI/india_housing_prices.csv
+        - File Path         : ./india_housing_prices.csv
         - File Size         : 41,113,393 bytes
         - SHA-256 Checksum  : b0032196fcf336799daf45f7fed16199ff62cf23717e6dee76911467fb1d6367
         - CSV Modification  : UNCHANGED (original raw file remains pristine)

@@ -2,6 +2,8 @@
 
 > A high-performance, full-stack PropTech research platform evaluating residential property price prediction across 250,000 Indian housing listings.
 
+**Developer:** Khyati Tyagi ([@khyatityagi](https://github.com/khyatityagi))
+
 ---
 
 ## 🏛️ System Architecture
@@ -58,7 +60,7 @@ Smart Estate AI Architecture
 Open a terminal window and navigate to the project root:
 
 ```bash
-cd "/Users/harsh/Desktop/Smart Estate AI"
+cd "Smart Estate AI"  # or your local project root
 
 # Install backend dependencies (if not already installed)
 python3 -m pip install -r requirements.txt fastapi uvicorn
@@ -78,7 +80,7 @@ python3 -m uvicorn backend.main:app --host 127.0.0.1 --port 8000 --reload
 Open a second terminal window:
 
 ```bash
-cd "/Users/harsh/Desktop/Smart Estate AI/frontend"
+cd frontend  # from the project root
 
 # Install Node dependencies (if first time)
 npm install

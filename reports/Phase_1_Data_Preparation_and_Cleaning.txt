@@ -1,7 +1,7 @@
 SMART ESTATE AI — DATA PREPARATION REPORT (BENGALURU HOUSING)
 =============================================================
 
-Source Dataset: /Users/harsh/Desktop/Smart Estate AI/bengaluru_house_prices.csv
+Source Dataset: ./bengaluru_house_prices.csv
 Raw Rows: 13,320
 Cleaned Rows: 12,496
 Train Rows: 9,996
